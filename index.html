@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marlévia – Mobile Fußpflege Berlin-Spandau</title>
 <meta name="description" content="Marlévia – Mobile Fußpflege in Berlin-Spandau. Hausbesuche sowie Besuche in Pflege- und Seniorenheimen. Termin unter 0177 8333058.">
-<link rel="icon" href="favicon.svg">
+<link rel="icon" href="logo.png">
 <style>
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
@@ -25,7 +25,8 @@ p{margin:0 0 1em}a{color:inherit}
 .w{max-width:1180px;margin:0 auto;padding:0 20px}
 header{position:sticky;top:0;z-index:5;background:var(--bd);color:#fff;border-bottom:1px solid #ffffff22}
 header .w{display:flex;align-items:center;gap:14px;min-height:64px;flex-wrap:wrap}
-.brand{text-decoration:none;font:34px/1 "Great Vibes",cursive;color:var(--au2);padding-top:4px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 26px "Cormorant Garamond",serif;color:var(--au2)}
+.brand img{width:42px;height:42px;border-radius:50%}
 nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
 nav a{color:#fff;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}
 nav a:hover,nav a:focus-visible{background:#ffffff1a}
@@ -43,6 +44,9 @@ header .call{padding:8px 16px;font-size:15px}
 .ghost{color:#fff;border:1px solid var(--au);padding:12px 20px;border-radius:40px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 .medal{display:grid;place-items:center}
 .ring{width:min(380px,80vw);aspect-ratio:1;border-radius:50%;border:2px solid var(--au);display:grid;place-items:center;text-align:center;padding:40px;box-shadow:0 0 0 12px #ffffff0d,0 0 0 13px #c9a24d55;background:#4a012833}
+.ring .lg{width:min(170px,40vw);border-radius:50%;margin-bottom:14px}
+.amedal img{width:180px;border-radius:50%;border:2px solid var(--au);box-shadow:0 0 0 8px light-dark(#f8f1f3,#2a0c1b),0 0 0 9px #c9a24d66}
+@media(max-width:700px){.amedal img{width:120px}}
 .mk{font:italic 500 clamp(18px,2.4vw,22px) "Cormorant Garamond",serif;color:#f3e3ea;letter-spacing:.02em}
 .mn{font:clamp(64px,10vw,92px)/1.1 "Great Vibes",cursive;color:var(--au2);margin:4px 0 2px}
 .orn{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--au);font-size:13px;margin-bottom:12px}.orn span{width:56px;height:1px;background:var(--au)}
@@ -96,7 +100,7 @@ a:focus-visible{outline:2px solid var(--au);outline-offset:2px}
 </head>
 <body>
 <header><div class="w">
- <a class="brand" href="#top">Marlévia</a>
+ <a class="brand" href="#top"><img src="logo.png" alt="">Marlévia</a>
  <nav><a href="#ueber-mich">Über mich</a><a href="#leistungen">Leistungen &amp; Preise</a><a href="#wo">Hausbesuch &amp; Pflegeheim</a><a href="#ablauf">Ablauf</a><a href="#kontakt">Kontakt</a></nav>
  <a class="call" href="tel:+491778333058">0177 8333058</a>
 </div></header>
@@ -109,11 +113,11 @@ a:focus-visible{outline:2px solid var(--au);outline-offset:2px}
   <p class="lead">Ich komme zu Ihnen nach Hause oder in Ihr Pflege- und Seniorenheim. Sie bleiben in vertrauter Umgebung, ich bringe alles mit, was für eine sorgfältige Fußpflege nötig ist.</p>
   <div class="btns"><a class="call" href="tel:+491778333058">Termin vereinbaren: 0177 8333058</a><a class="ghost" href="mailto:fusspflege@marlevia.de">fusspflege@marlevia.de</a></div>
  </div>
- <div class="medal"><div class="ring"><div><div class="mk">Mobile Fußpflege</div><div class="mn">Marlévia</div><div class="orn"><span></span>✦<span></span></div><q>Ihre Schönheit ist meine Leidenschaft.</q></div></div></div>
+ <div class="medal"><div class="ring"><div><img class="lg" src="logo.png" alt="Logo Marlévia – Mobile Fußpflege"><br><q>Ihre Schönheit ist meine Leidenschaft.</q></div></div></div>
 </div></div>
 
 <section id="ueber-mich" class="soft"><div class="w about">
- <div class="amedal"><div class="mono">M</div></div>
+ <div class="amedal"><img src="logo.png" alt=""></div>
  <div>
   <h2>Ich bin Marlena</h2>
   <p>Mein Name ist Marlena Laskowska. Bevor ich mich mit Marlévia selbstständig gemacht habe, habe ich in der Pflege gearbeitet und viele ältere Menschen in ihrem Alltag begleitet. Danach habe ich Bewohnerinnen und Bewohner in Pflegeheimen regelmäßig zur Fußpflege besucht. Deshalb kenne ich den Alltag dort von beiden Seiten.</p>
