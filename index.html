@@ -64,6 +64,10 @@ section{padding:72px 0}
 .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px dashed light-dark(#dcc5cf,#4a2234)}
 .row b{font:600 26px/1 "Cormorant Garamond",serif;color:light-dark(var(--bd),var(--au2));white-space:nowrap}
 .note{font-size:14px;color:var(--mut);margin:0}
+.about{display:grid;grid-template-columns:200px minmax(0,1fr);gap:48px;align-items:start;max-width:1000px}
+@media(max-width:700px){.about{grid-template-columns:minmax(0,1fr);gap:20px}}
+.amedal img{width:180px;border-radius:50%;border:2px solid var(--au);box-shadow:0 0 0 8px light-dark(#fff,#1a0610),0 0 0 9px #c9a24d66}
+.about p{max-width:40em}.sig{font:italic 500 28px "Cormorant Garamond",serif;color:light-dark(var(--bd),var(--au2))}
 .where{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
 .where .card{border-top:4px solid var(--au)}
 .where ul{margin:10px 0 0;padding-left:20px;color:var(--mut)}
@@ -90,7 +94,7 @@ a:focus-visible{outline:2px solid var(--au);outline-offset:2px}
 <body>
 <header><div class="w">
  <a class="brand" href="#top"><img src="logo.png" alt="">Marlévia</a>
- <nav><a href="#leistungen">Leistungen &amp; Preise</a><a href="#wo">Hausbesuch &amp; Pflegeheim</a><a href="#ablauf">Ablauf</a><a href="#kontakt">Kontakt</a></nav>
+ <nav><a href="#ueber-mich">Über mich</a><a href="#leistungen">Leistungen &amp; Preise</a><a href="#wo">Hausbesuch &amp; Pflegeheim</a><a href="#ablauf">Ablauf</a><a href="#kontakt">Kontakt</a></nav>
  <a class="call" href="tel:+491778333058">0177 8333058</a>
 </div></header>
 
@@ -105,6 +109,17 @@ a:focus-visible{outline:2px solid var(--au);outline-offset:2px}
  <div class="medal"><div class="ring"><div><img src="logo.png" alt="Logo Marlévia – Mobile Fußpflege"><br><q>Ihre Schönheit ist meine Leidenschaft.</q></div></div></div>
 </div></div>
 
+<section id="ueber-mich" class="soft"><div class="w about">
+ <div class="amedal"><img src="logo.png" alt=""></div>
+ <div>
+  <h2>Ich bin Marlena</h2>
+  <p>Mein Name ist Marlena Laskowska. Bevor ich mich mit Marlévia selbstständig gemacht habe, habe ich in der Pflege gearbeitet und viele ältere Menschen in ihrem Alltag begleitet. Danach habe ich Bewohnerinnen und Bewohner in Pflegeheimen regelmäßig zur Fußpflege besucht. Deshalb kenne ich den Alltag dort von beiden Seiten.</p>
+  <p>An der Fußpflege mag ich die Arbeit mit den Händen und die Zeit mit den Menschen. Beim ersten Besuch frage ich, was Ihnen wichtig ist. Manche freuen sich auf ein Gespräch, andere genießen lieber die Ruhe – beides ist für mich selbstverständlich.</p>
+  <p>Für die mobile Fußpflege komme ich zu Ihnen nach Hause oder in Ihre Pflegeeinrichtung in Berlin-Spandau. Ich freue mich darauf, Sie kennenzulernen.</p>
+  <p class="sig">Marlena Laskowska</p>
+ </div>
+</div></section>
+
 <section id="leistungen"><div class="w">
  <h2>Leistungen und Preise</h2>
  <p class="intro">Kosmetische Fußpflege mit Ruhe und Zeit – sorgfältig, hygienisch und schonend. Jedes Instrument wird nach der Behandlung gründlich gereinigt und desinfiziert.</p>
@@ -117,6 +132,7 @@ a:focus-visible{outline:2px solid var(--au);outline-offset:2px}
    <div class="pcard"><h3>Hausbesuch</h3><p class="sub">bei Ihnen zu Hause, Anfahrt inklusive</p>
     <div class="row"><span>Fußpflege</span><b>50 €</b></div>
     <div class="row"><span>Fußpflege mit Fußbad</span><b>55 €</b></div>
+    <div class="row"><span>Handpflege / Maniküre (ohne Lack)</span><b>20 €</b></div>
    </div>
    <div class="pcard"><h3>Im Pflege- und Seniorenheim</h3><p class="sub">für Bewohnerinnen und Bewohner</p>
     <div class="row"><span>Fußpflege</span><b>35 €</b></div>
